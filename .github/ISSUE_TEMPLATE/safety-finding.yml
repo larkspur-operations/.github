@@ -1,0 +1,47 @@
+name: Safety finding
+description: Record a safety finding from an audit, walk-around or incident review
+type: Task
+labels: ["safety"]
+body:
+  - type: dropdown
+    id: terminal
+    attributes:
+      label: Terminal
+      options: [Reno, Stockton, Fresno, Sacramento, Sparks, Modesto, Carson City]
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: Where on the site, for example door 14, fuel island, yard lane 3
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation
+      description: What was seen, when (local time, 24-hour) and by whom, stated as a fact. Drivers appear as D-nn.
+    validations:
+      required: true
+  - type: textarea
+    id: standard
+    attributes:
+      label: Standard
+      description: The checklist section or regulation that applies.
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk
+      description: What could happen and to whom. End with the severity, S1 Immediate danger, S2 Serious, S3 Gap in a control or S4 Observation.
+    validations:
+      required: true
+  - type: textarea
+    id: action
+    attributes:
+      label: Required action
+      description: What has to be done, by whom, by when.
+    validations:
+      required: true
