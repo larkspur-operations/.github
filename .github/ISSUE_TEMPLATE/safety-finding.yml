@@ -35,7 +35,7 @@ body:
     id: risk
     attributes:
       label: Risk
-      description: What could happen and to whom. End with the severity, S1 Immediate danger, S2 Serious, S3 Gap in a control or S4 Observation.
+      description: What could happen and to whom. End with the severity, S1 Immediate danger, S2 Hazard, S3 Gap in a control or S4 Observation.
     validations:
       required: true
   - type: textarea
